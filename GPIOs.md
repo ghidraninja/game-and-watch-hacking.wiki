@@ -28,7 +28,7 @@ Pin 9
 	AF: 14 (LCD_R5) 
 Pin 10
 	Mode: Alternate function mode
-	AF: 12 (LCD_B4)
+	AF: 12 (LCD_B1)
 Pin 11
 	Mode: Alternate function mode
 	AF: 14 (LCD_R4)
