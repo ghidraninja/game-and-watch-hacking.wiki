@@ -1,12 +1,13 @@
+# FPC Connector
 This describes the connection of the FPC connector towards the STM32:
 
 
 ```
 GND
-    VCC?
-VCC2?
+    VCC (1.8)
+VCC (3.3)
     GND
-54 PB15 SPI2_MOSI/I2S2_SDO???
+54 PB15 SPI2_MOSI/I2S2_SDO
     31 PA7 LCD_VSYNC
 63 PC6 LCD_HSYNC
     53 PB14 LCD_CLK
@@ -36,3 +37,8 @@ VCC2?
     GND
 GND
 ```
+
+# SPI Startup Data
+
+This is needed to bring up the display, sent in bursts of two bytes with 100ms pause in between.
+0880 6e80 8080 6800 d000 1b00 e000 6a80 8000 1480
